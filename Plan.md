@@ -16,7 +16,7 @@ And the questions will be:
 Q1: When did "A Minecraft movie" come out?
 Q2: Who plays the character Steve?
 Q3: What did "Steve" want as a kid?
-Q4: Finish the line, "Flint and _____"
-Q5: Finish the line "_____ bucket release"
+Q4: Finish the line, "Flint and *Blank*"
+Q5: Finish the line "*Blank* bucket release"
 Q6: What is the name of the movie "A Minecraft movie"?
 Q7: Where was "A Minecraft Movie" filmed?
