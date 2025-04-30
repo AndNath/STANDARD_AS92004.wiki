@@ -11,3 +11,5 @@ T3: Tested the code and noticed the time delay between answer input and answer o
 T4: Re-ran the code to test if the time delay change worked. The answer appeared faster than previously, which was the wanted outcome
 
 T5: I Wanted to make it tell you the right answer if you get it wrong, to do this I added the "The Correct answer was {}" and ".format(Answer_list[i]," to the quiz. I then ran the code to test if it works, and it worked as intended first try.
+
+T6: Played the quiz out of boredom, but all the questions work when you get them right.
